@@ -364,6 +364,10 @@ The docs are feature-organized and are the product source of truth. Start with
 Sanctioned Live is deliberately separate. Provider credentials never enter the
 client bundle or persistent browser storage.
 
+## License
+
+TokenBurner 3000 is released under the [MIT License](LICENSE).
+
 ---
 
 <div align="center">
