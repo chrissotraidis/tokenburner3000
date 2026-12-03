@@ -9,6 +9,7 @@
 [![Vite 8](https://img.shields.io/badge/Vite-8-bd34fe?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
 [![Tests 23](https://img.shields.io/badge/Tests-23%20passing-39ff14?style=for-the-badge&logo=vitest&logoColor=black)](#release-gates)
 [![Live providers 8](https://img.shields.io/badge/Live%20providers-8-ff5e00?style=for-the-badge)](#spend-actual-money-sanctioned-live)
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/xwHfUD2bxW)
 
 `19 FIGHTERS` · `5 ARENAS` · `60 SECONDS` · `1 OFFICIAL REGULATORY BODY`
 
